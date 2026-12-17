@@ -11,7 +11,7 @@
 7. [Installation](#installation)
 8. [Usage](#usage)
 9. [Acknowledgements](#acknowledgements)
-10. [License](#license)
+
 
 ---
 
