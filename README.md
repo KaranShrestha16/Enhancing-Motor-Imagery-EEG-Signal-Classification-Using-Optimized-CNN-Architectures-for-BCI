@@ -163,9 +163,6 @@ This project was conducted as part of the MSc in Data Science program at the Uni
 **Supervisor:** Amin Noroozi Fakhabi\
 **Student:** Karan Shrestha
 
----
 
-## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
 
